@@ -28,3 +28,4 @@ Use the Server Actions created by the Backend Specialist.
 If you need a new database field (e.g., "I need a 'views' column"), STOP and tell the user:
 
 "I need a database change. Please run /backend to add the column."
+
