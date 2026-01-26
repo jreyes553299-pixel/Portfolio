@@ -8,9 +8,9 @@ Showcase: Demonstrates "Kinetic UI", Glassmorphism 2.0, and "Product Thinking".
 Platform: A fully functional web app with an Admin Dashboard, Guestbook, and Real-time Analytics.
 
 2. TECH STACK (STRICT)
-Frontend: Next.js 15 (App Router), React 19, TypeScript.
+Frontend: Next.js 15 (App Router), React 19, TypeScript. 
 
-Styling: Tailwind CSS (with tailwind-merge and clsx), Framer Motion.
+Styling: Tailwind CSS (with tailwind-merge and clsx), Framer Motion. 
 
 Backend: Supabase (PostgreSQL, Auth, Storage, Realtime).
 
